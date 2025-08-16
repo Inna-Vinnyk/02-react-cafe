@@ -10,7 +10,7 @@ interface VoteOptionsProps {
 export default function VoteOptions({
   onVote,
   onReset,
-  canReset,
+  canReset = true,
 }: VoteOptionsProps) {
   return (
     <div className={css.container}>
